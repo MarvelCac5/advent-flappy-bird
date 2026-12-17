@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://j06ltcu4ro2n"]
+
+[ext_resource type="Script" uid="uid://qjbakqioiq6v" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bimaytq1al1vx" path="res://assets/bird1.png" id="2_g2els"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jyhfs"]
+radius = 24.0
+
+[node name="Player" type="CharacterBody2D" unique_id=640839717]
+motion_mode = 1
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=389841443]
+scale = Vector2(1.255, 1.255)
+texture = ExtResource("2_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=984238106]
+shape = SubResource("CircleShape2D_jyhfs")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1367620421]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
